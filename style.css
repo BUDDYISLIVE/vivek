@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1518791841217-8f162f1e1131") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Dark overlay on background */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 900px;
+    height: 480px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    display: flex;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+/* Left section */
+.info-section {
+    width: 45%;
+    background: linear-gradient(
+        rgba(255, 122, 24, 0.85),
+        rgba(255, 94, 98, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1595433562696-e01a90c3b6d4") center/cover;
+    color: white;
+    padding: 40px;
+}
+
+.info-section h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.info-section p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Right section */
+.form-section {
+    width: 55%;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+}
+
+.form-section h2 {
+    color: #ff5e62;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #ff7a18;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #ff7a18, #ff5e62);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
